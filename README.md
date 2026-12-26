@@ -2,13 +2,13 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=87CEEB&background=000000&center=true&vCenter=true&width=520&lines=Tecn%C3%B3logo+y+desarrollador+software;Cartagena+de+Indias%2C+Colombia;Del+c%C3%B3digo+al+despliegue" alt="Tecnólogo y desarrollador web en Cartagena de Indias"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=87CEEB&background=000000&center=true&vCenter=true&width=520&lines=Tecn%C3%B3logo+y+desarrollador+web;Cartagena+de+Indias%2C+Colombia;Del+c%C3%B3digo+al+despliegue" alt="Tecnólogo y desarrollador web en Cartagena de Indias"/>
 
 </div>
 
 <img src="https://img.shields.io/badge/Sobre%20m%C3%AD-87CEEB?style=for-the-badge" alt="Sobre mí"/>
 
-Desarrollo web y las llevo hasta el despliegue. Cartagena 🇨🇴.
+Desarrollo soluciones web y las llevo hasta el despliegue. Tengo mi propia empresa de desarrollo en Cartagena 🇨🇴.
 
 <img src="https://img.shields.io/badge/Herramientas-87CEEB?style=for-the-badge" alt="Herramientas"/>
 
@@ -27,7 +27,7 @@ Desarrollo web y las llevo hasta el despliegue. Cartagena 🇨🇴.
 
 </div>
 
-<img src="https://img.shields.io/badge/Proyectos-87CEEB?style=for-the-badge" alt="Proyectos"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%" alt=""/>
 
 | Proyecto | Descripción |
 |---|---|
