@@ -8,7 +8,7 @@
 
 <img src="https://img.shields.io/badge/Sobre%20m%C3%AD-87CEEB?style=for-the-badge" alt="Sobre mí"/>
 
-Desarrollo soluciones web y las llevo hasta el despliegue. Tengo mi propia empresa de desarrollo en Cartagena 🇨🇴.
+Desarrollo web y las llevo hasta el despliegue. Cartagena 🇨🇴.
 
 <img src="https://img.shields.io/badge/Herramientas-87CEEB?style=for-the-badge" alt="Herramientas"/>
 
