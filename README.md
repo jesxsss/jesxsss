@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=87CEEB&background=000000&center=true&vCenter=true&width=520&lines=Tecn%C3%B3logo+y+desarrollador+web;Cartagena+de+Indias%2C+Colombia;Del+c%C3%B3digo+al+despliegue" alt="Tecnólogo y desarrollador web en Cartagena de Indias"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=87CEEB&background=000000&center=true&vCenter=true&width=520&lines=Tecn%C3%B3logo+y+desarrollador+software;Cartagena+de+Indias%2C+Colombia;Del+c%C3%B3digo+al+despliegue" alt="Tecnólogo y desarrollador web en Cartagena de Indias"/>
 
 </div>
 
