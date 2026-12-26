@@ -29,11 +29,4 @@ Desarrollo soluciones web y las llevo hasta el despliegue. Tengo mi propia empre
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%" alt=""/>
 
-| Proyecto | Descripción |
-|---|---|
-| [PokeDex](https://github.com/jesxsss/pokedexx) | Aplicación en Angular desplegada en Azure y Google Cloud |
-| Control de asistencia | Aplicación web para una fundación |
-| Mantenimientos TIC | Formato web para el mantenimiento de equipos tecnológicos |
-| Predicción de emergencias | Modelo analítico de demanda de emergencias en redes de gas natural (en curso) |
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%" alt=""/>
